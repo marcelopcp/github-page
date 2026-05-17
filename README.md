@@ -19,5 +19,5 @@ Busco oportunidades para crescer profissionalmente, aprender e contribuir com pr
 
 📫 Contato
 E-mail: marcelopcp07@gmail.com
-LinkedIn: 
-GitHub: 
+LinkedIn: www.linkedin.com/in/marcelo-pacheco-b81661195
+GitHub: https://github.com/marcelopcp/github-page.git
